@@ -1,0 +1,61 @@
+<section class="phead">
+  <img class="bg" src="assets/img/p/b04.webp" alt="" aria-hidden="true">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h1>예약 · 문의</h1>
+    <p>교회 이름 · 날짜 · 장소 · 예상 인원을 남겨 주시면 프로그램 구성안과 견적을 보내 드립니다.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap cgrid">
+    <div class="form">
+      <form id="askForm" novalidate>
+        <h2>교회행사 문의</h2>
+        <p class="lead" style="font-size:15px"><i style="color:var(--gold);font-style:normal">*</i> 표시만 적어도 연락드립니다.</p>
+        <div class="fg">
+          <div><label for="fOrg">교회 · 단체 이름</label><input id="fOrg" name="org" autocomplete="organization" placeholder="예) ○○교회 남선교회"></div>
+          <div><label for="fName">담당자 성함 <i>*</i></label><input id="fName" name="name" autocomplete="name" required></div>
+          <div><label for="fTel">연락처 <i>*</i></label><input id="fTel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></div>
+          <div><label for="fMail">이메일</label><input id="fMail" name="email" type="email" autocomplete="email"></div>
+          <div><label for="fType">행사 종류</label>
+            <select id="fType" name="type">
+              <option value="">선택해 주세요</option>
+              <option>전교인 체육대회 · 명랑운동회</option>
+              <option>교회 연합 · 노회 체육대회</option>
+              <option>성탄 · 송년의 밤</option>
+              <option>선교회 · 구역 친교 모임</option>
+              <option>수련회 · 성경학교</option>
+              <option>실버 레크리에이션 · 어르신 잔치</option>
+              <option>새생명 · 전도 축제</option>
+              <option>음향 · 장비 렌탈</option>
+              <option>기타</option>
+            </select></div>
+          <div><label for="fDate">행사 날짜</label><input id="fDate" name="date" placeholder="예) 2027년 5월 둘째 주 토요일"></div>
+          <div><label for="fPlace">장소</label><input id="fPlace" name="place" placeholder="예) 교회 친교실 · ○○ 실내체육관 · 미정"></div>
+          <div><label for="fPeople">예상 인원</label><input id="fPeople" name="people" placeholder="예) 200명 · 어린이 포함"></div>
+          <div class="full"><label for="fMsg">궁금한 점 · 요청</label><textarea id="fMsg" name="msg" placeholder="예배 순서, 원하시는 프로그램, 예산, 장비가 필요한지 등을 편하게 적어 주세요."></textarea></div>
+        </div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="agree" for="fAgree"><input id="fAgree" type="checkbox"><span>문의 답변을 위해 성함 · 연락처 · 이메일을 수집하고, 상담이 끝나면 지체 없이 파기하는 데 동의합니다.</span></label>
+        <button class="btn btn-gold" type="submit">{{I_FORM}}문의 보내기</button>
+      </form>
+      <div class="done" id="formDone" role="status">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg>
+        <b>문의가 잘 전달되었습니다</b>
+        <p id="doneMsg">확인하는 대로 연락드리겠습니다. 급하시면 <a href="tel:{{TEL}}" style="color:var(--gold);font-weight:700">{{TEL}}</a> 으로 전화 주세요.</p>
+      </div>
+    </div>
+
+    <aside class="side">
+      <a class="ccard tel" href="tel:{{TEL}}"><span class="ic">{{I_TEL}}</span><span><b>{{TEL}}</b><small>전화 상담 · 매일 08:00 ~ 22:00</small></span></a>
+      <a class="ccard kakao" href="{{KAKAO}}" target="_blank" rel="noopener"><span class="ic">{{I_KAKAO}}</span><span><b>카카오톡 상담</b><small>순서지 · 장소 사진 보내기 편해요</small></span></a>
+      <a class="ccard blog" href="{{BLOG}}" target="_blank" rel="noopener"><span class="ic">{{I_BLOG}}</span><span><b>네이버 블로그</b><small>교회행사 후기 · 준비 노하우</small></span></a>
+      <dl class="info">
+        <dt>이메일</dt><dd><a href="mailto:{{MAIL}}">{{MAIL}}</a></dd>
+        <dt>진행 지역</dt><dd>전국 (장비 · 인력 함께 이동)</dd>
+        <dt>문의하실 때 알려 주시면 좋아요</dt><dd>교회 이름 · 날짜 · 장소 · 인원 · 대상 부서 · 예배 순서 · 필요한 장비</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
